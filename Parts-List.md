@@ -1,42 +1,39 @@
-.. image:: https://travis-ci.org/PitMasterFlex/read_temps.svg?branch=master
-    :target: https://travis-ci.org/PitMasterFlex/read_temps
+# PittMaster-Flex Parts list
+Herein is a list of parts that currently make up the first prototype of the PittMaster
 
-pitmasterflex is a python tool that is used to control temp sensors and various other things on a raspberry pi
+# Raspberry Pi
+Raspberry Pi 2 Model B+
+- http://amzn.to/1oeaDQ9
+
+Screen:
+- https://www.adafruit.com/products/2441
+
+# Breadboard
+Any breadboard will work.
+- http://www.amazon.com/gp/product/B01258UZMC?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00
+
+# Probes
+The probes are an ongoing project of discovery. At this moment we are equipped to handle both K-Type thermocouples, as well as the more common Thermistor probes:
+
+## Thermistor
+- 2x 'meat' http://www.amazon.com/gp/product/B00BIX3RTE?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s02
+- 1x 'grill' http://www.amazon.com/gp/product/B008OWZMMW?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s01
+
+## Thermocouple:
+- 1x 'k-type thermocouple' https://www.adafruit.com/products/270
+
+### Probe attachment ports
+2.5mm jack (still stereo but can be made to work)
+- http://www.amazon.com/Mount-Female-2-5mm-Stereo-Socket/dp/B008SNZYTI
+
+These are 3.5mm stereo plugs. They're wrong, but can be made to work if some amount of strategic violence is applied.
+- https://www.adafruit.com/products/1699
+
+## Probe readers
+We're currently using the 1-wire protocol and a thermocouple adapter:
+- 1x https://www.adafruit.com/products/1727
+
+Analog to Digital converter for Thermistors:
+- http://amzn.to/1UScCEb
 
 
-Getting Started
-===============
-pitmasterflex should only be used by trained professionals right now. Please check back soon for updates!
-
-
-
-Installing
-==========
-Coming soon!!
-
-
-Contributing
-============
-Interested in helping? We need awesome people of all kinds! Check the wiki for things you could help with!
-
-
-Reporting Issues
-================
-To report a problem with pitmasterflex or to make a feature request open an
-`issue <https://github.com/PitMasterFlex/read_temps/issues>`_ on GitHub.
-
-
-Community
-=========
-Find us on `Facebook <https://www.facebook.com/The-BBQ-Pit-Master-890235201097945/>`_.
-
-We are on `Twitter <https://twiter.com/>`_ too.
-
-Check out our videos on `YouTube <https://youtube.com/>`_.
-
-
-Parts List
-==========
-Looking for a list of parts you need to buy for your raspberry pi to turn it into a BBQ PitMasterFlex?
-
-Look no further: `Parts List <https://github.com/PitMasterFlex/read_temps/parts.md>`_.
